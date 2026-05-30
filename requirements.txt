@@ -1,3 +1,4 @@
 scapy
 river
 colorama
+PySide6>=6.6

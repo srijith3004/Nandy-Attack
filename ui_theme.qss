@@ -1,0 +1,86 @@
+/* Nandy Attack UI theme: blue-and-white cybersecurity style */
+
+QWidget {
+  background: #f4f9ff;
+  color: #1c2733;
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 12px;
+}
+
+#navList {
+  background: #ffffff;
+  border-right: 1px solid #dbe5f4;
+}
+
+QListWidget::item {
+  padding: 14px 16px;
+  border-radius: 8px;
+}
+
+QListWidget::item:selected {
+  background: #e7f1ff;
+  color: #0f3f7d;
+}
+
+#statusCard {
+  background: #ffffff;
+  border: 1px solid #d3e2f4;
+  border-radius: 16px;
+  min-height: 120px;
+}
+
+QLabel[type="sectionTitle"] {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f3f7d;
+}
+
+QLabel[type="sectionHeader"] {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+QLabel[type="cardTitle"] {
+  color: #5b7ea8;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+QLabel[type="cardValue"] {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f3f7d;
+}
+
+QPushButton {
+  background: #1b63c6;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+QPushButton:hover {
+  background: #1f75e0;
+}
+
+QPushButton:disabled {
+  background: #a8c6f8;
+}
+
+QTextEdit, QLineEdit, QTableWidget {
+  background: #ffffff;
+  border: 1px solid #dbe5f4;
+  border-radius: 10px;
+}
+
+QTableWidget::item {
+  padding: 8px;
+}
+
+QHeaderView::section {
+  background: #eef5ff;
+  padding: 8px;
+  border: none;
+}
